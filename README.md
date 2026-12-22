@@ -1,6 +1,6 @@
 # Hi, I'm Ray Chehade
 
-I'm a Mathematics student (Data Science option) at Saint Joseph University of Beirut (USJ), graduating in June 2027. I'm interested in data analysis and business intelligence.
+I'm a Mathematics student (Data Science option) at Saint Joseph University of Beirut (USJ), graduating in June 2027. I'm interested in data science, ML, AI, business intelligence, and turning messy data into decisions.
 
 ## Tools
 Python, R, SQL, Power BI, C++
