@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Ray Chehade
 
-<!--
-**raychehade/raychehade** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Mathematics student (Data Science option) at Saint Joseph University of Beirut (USJ), graduating in June 2027. I'm interested in data analysis and business intelligence.
 
-Here are some ideas to get you started:
+## Tools
+Python, R, SQL, Power BI, C++
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects (repositories coming soon)
+- **AI exposure and wages in US healthcare occupations:** data cleaning, merging and regression analysis
+- **TriageRoute:** patient triage and ambulance routing agent, built with AI-assisted tools
+- **Global armed conflicts analysis:** 37+ years of data, Python and Power BI
+- **Data mining labs:** KNN, k-Means and neural networks
+
+## Contact
+[LinkedIn](https://linkedin.com/in/raychehadeh)
